@@ -31,7 +31,7 @@
 ```json
 {
     "error": {
-        "code": 404,
+        "code": 2001,
         "message": "not_found"
     },
     "jsonrpc": "2.0"
