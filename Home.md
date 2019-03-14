@@ -1,1 +1,1 @@
-Welcome to the susuts-frontend wiki!
+Главная страница Wiki документации на API
