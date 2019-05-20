@@ -1,6 +1,8 @@
 Главная страница Wiki документации на API
 
   * [Home](./Home)
+  * [Описание](./Описание)
+  * [Ошибки](./Ошибки)
   * Polygon
     * [polygon.getCredentials](./Polygon%3A-polygon.getCredentials)
     * [polygon.getTasksList](./Polygon%3A-polygon.getTasksList)
