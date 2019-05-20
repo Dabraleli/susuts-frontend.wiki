@@ -3,6 +3,7 @@
   * [Home](./Home)
   * [Описание](./Описание)
   * [Ошибки](./Ошибки)
+  * [Уровни доступа](./Уровни доступа)
   * Polygon
     * [polygon.getCredentials](./Polygon%3A-polygon.getCredentials)
     * [polygon.getTasksList](./Polygon%3A-polygon.getTasksList)
