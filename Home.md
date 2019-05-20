@@ -10,8 +10,8 @@
     * [polygon.importTask](./Polygon%3A-polygon.importTask) [![Преподаватель](https://img.shields.io/badge/Преподаватель-CCCC00.svg)](https://shields.io/)
     * [polygon.setCredentials](./Polygon%3A-polygon.setCredentials) [![Преподаватель](https://img.shields.io/badge/Преподаватель-CCCC00.svg)](https://shields.io/)
   * Tasks
-    * [tasks.addNewTag](./Tasks%3A-tasks.addNewTag) 
-    * [tasks.getAllTags](./Tasks%3A-tasks.getAllTags) [![Администратор](https://img.shields.io/badge/Администратор-FF0000.svg)](https://shields.io/)
+    * [tasks.addNewTag](./Tasks%3A-tasks.addNewTag) [![Администратор](https://img.shields.io/badge/Администратор-FF0000.svg)](https://shields.io/)
+    * [tasks.getAllTags](./Tasks%3A-tasks.getAllTags) 
   * User
     * [user.authorize](./User%3A-user.authorize)
     * [user.checkEmail](./User%3A-user.checkEmail)
