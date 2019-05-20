@@ -1,8 +1,8 @@
   * [Home](./Home)
   * Polygon
-    * [getCredentials](./Polygon%3A-getCredentials)
-    * [getTasksList](./Polygon%3A-getTasksList)
-    * [polygon.importTask](./Polygon%3A-polygon.importTask)
+    * [getCredentials 🔒](./Polygon%3A-getCredentials-🔒)
+    * [getTasksList 🔒](./Polygon%3A-getTasksList-🔒)
+    * [polygon.importTask 🔒](./Polygon%3A-polygon.importTask-🔒)
     * [polygon.setCredentials 🔒](./Polygon%3A-polygon.setCredentials-🔒)
   * Tasks
     * [tasks.addNewTag 🔒](./Tasks%3A-tasks.addNewTag-🔒)
