@@ -26,14 +26,12 @@
 {
     "jsonrpc": "2.0",
     "result": {
-        "result": {
-            "inputFile": "stdin",
-            "interactive": false,
-            "memoryLimit": 256,
-            "outputFile": "stdout",
-            "timeLimit": 1000
-        },
-        "status": "OK"
+        "id": 6,
+        "name": "",
+        "tags": [
+            1,
+            2
+        ]
     }
 }
 ```
