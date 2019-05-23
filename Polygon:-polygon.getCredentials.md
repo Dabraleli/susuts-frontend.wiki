@@ -2,6 +2,8 @@
 
 # Получить ключи от Polygon
 
+**Внимание!** Эти ключи сначала нужно задать с помощью [polygon.setCredentials](./../Polygon:-polygon.setCredentials)
+
 ##  Пример запроса 
 ```json
 {
