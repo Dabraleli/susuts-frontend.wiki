@@ -16,7 +16,7 @@
 	"params":{
 		"access_token":"eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJhbCI6IjEwIiwiaWQiOiIyIiwidW4iOiJ0ZXN0MSJ9.E6Z1OwRAuf1T+1ttVBiQVdnC5GuyvEXkpqCg29WOkg4RVxKIM1x5QbQlQs8B82L35t3+zKWX5L5g0Wy5qu6AhQ==",
 		"tid":54845,
-		"tags":["123"]
+		"tags":[1, 2]
 	}
 }
 ```
