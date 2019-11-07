@@ -12,6 +12,7 @@
   * Tasks
     * [tasks.addNewTag](./Tasks%3A-tasks.addNewTag) [![Администратор](https://img.shields.io/badge/Администратор-FF0000.svg)](https://shields.io/)
     * [tasks.getAllTags](./Tasks%3A-tasks.getAllTags) 
+    * [task.get](./Tasks%3A-task.get)
   * User
     * [user.authorize](./User%3A-user.authorize)
     * [user.checkEmail](./User%3A-user.checkEmail)
